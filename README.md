@@ -108,7 +108,7 @@ Never upload ".env" files or API keys to GitHub.
 
 Add your deployed website URL here after deployment:
 
-Live Demo: YOUR_VERCEL_URL
+Live Demo: https://venturelens-ai-seven.vercel.app/
 
 🎯 Project Objective
 
